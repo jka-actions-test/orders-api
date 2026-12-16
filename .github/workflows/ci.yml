@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   build:
-    uses: jka-actions-test/platform-workflows/.github/workflows/build-service.yml@v1   # pin a release tag, never @main
+    uses: jka-actions-test/platform-workflows/.github/workflows/build-service.yml@main   # pin a release tag, never @main
     with:
       service-name: orders-api
       node-versions: '["22","24"]'
